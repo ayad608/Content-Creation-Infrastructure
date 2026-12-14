@@ -1,0 +1,23 @@
+# مجلدات الأدوات (بتتثبت على كل جهاز، مش بتتحفظ في المستودع)
+venvs/
+.venv/
+node_modules/
+
+# مخرجات الشغل
+work/
+out/
+output/
+*.mp4
+*.wav
+*.mp3
+*.m4a
+*.ass
+
+# إعداداتك الشخصية (في نسخة جاهزة اسمها config.env.example)
+config.env
+
+# ملفات النظام
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
